@@ -1,2 +1,2 @@
-from ...rust import Enum, Struct, Tuple, Dict
-Fixed = Tuple[str]
+from ...rust import Enum, make_struct, make_tuple, Dict
+Fixed = make_tuple("Fixed", [str])
